@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .stat-card {
+    @apply bg-white p-6 rounded-xl shadow-md transition-all hover:shadow-lg hover:-translate-y-1;
+  }
+  .sidebar-link {
+    @apply w-full flex items-center gap-3 px-4 py-3 rounded-lg transition-all;
+  }
+  .sidebar-link:hover {
+    @apply bg-white bg-opacity-10 pl-5;
+  }
+  .sidebar-link.active {
+    @apply bg-white bg-opacity-20 border-l-4 border-white pl-5;
+  }
+}
